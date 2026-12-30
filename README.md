@@ -4,7 +4,7 @@
 
 Data Analysis · Analytics Engineering · Data Engineering · Data Science · Operational Research
 
-I work in operational research and data analytics. I use SQL, Python and R to prepare data, check results and build reports people can use. My PhD in Mathematics focused on optimisation and financial modelling.
+Operational research and data analytics, with a PhD in Mathematics focused on optimisation and financial modelling. The projects cover data preparation, validation and reporting in SQL, Python and R.
 
 [Portfolio website](https://tolulopelatunde.github.io/) · [LinkedIn](https://www.linkedin.com/in/tolulope-latunde/)
 
@@ -12,7 +12,7 @@ I work in operational research and data analytics. I use SQL, Python and R to pr
 
 ### [Enterprise Publishing Analytics Showcase](https://github.com/TolulopeLatunde/enterprise-publishing-analytics-showcase)
 
-I built this example to show what happens when a journal sends a revised citation count. It uses synthetic records to demonstrate incremental ingestion, checkpointing, validation and dbt models. The pipeline exports Parquet tables and an HTML report.
+This example shows how the pipeline handles a revised citation count from a journal. It uses synthetic records to demonstrate incremental ingestion, checkpointing, validation and dbt models. The pipeline exports Parquet tables and an HTML report.
 
 **Python · SQL · SQLite · DuckDB · dbt · Parquet · GitHub Actions**
 
@@ -54,6 +54,6 @@ You can run the example locally or inspect the GitHub Actions runs. The reposito
 
 ## Engineering principles
 
-I document how I calculate metrics and how to rerun each analysis. Where the original data is private, I use synthetic examples to show the approach.
+Project documentation explains how metrics are calculated and how to rerun the analysis. Synthetic examples are used where the original data is private.
 
-[Explore my full portfolio](https://tolulopelatunde.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/tolulope-latunde/)
+[Full portfolio](https://tolulopelatunde.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/tolulope-latunde/)
