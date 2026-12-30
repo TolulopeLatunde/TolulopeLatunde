@@ -4,7 +4,7 @@
 
 Data Analysis · Analytics Engineering · Data Engineering · Data Science · Operational Research
 
-I combine mathematical modelling, statistical reasoning and reproducible engineering to turn complex data into reliable analytical products and evidence-based decisions. My professional background includes operational research and data analytics, supported by a PhD in Mathematics.
+I work in operational research and data analytics. I use SQL, Python and R to prepare data, check results and build reports people can use. My PhD in Mathematics focused on optimisation and financial modelling.
 
 [Portfolio website](https://tolulopelatunde.github.io/) · [LinkedIn](https://www.linkedin.com/in/tolulope-latunde/)
 
@@ -12,13 +12,13 @@ I combine mathematical modelling, statistical reasoning and reproducible enginee
 
 ### [Enterprise Publishing Analytics Showcase](https://github.com/TolulopeLatunde/enterprise-publishing-analytics-showcase)
 
-An independently implemented, reproducible publishing analytics platform using synthetic records. It demonstrates transactional incremental ingestion, persistent checkpoints, revision handling, quarantine, dimensional modelling, dbt quality tests, Parquet exports and automated stakeholder reporting.
+I built this example to show what happens when a journal sends a revised citation count. It uses synthetic records to demonstrate incremental ingestion, checkpointing, validation and dbt models. The pipeline exports Parquet tables and an HTML report.
 
 **Python · SQL · SQLite · DuckDB · dbt · Parquet · GitHub Actions**
 
 [Explore the repository](https://github.com/TolulopeLatunde/enterprise-publishing-analytics-showcase) · [Automated quality checks](https://github.com/TolulopeLatunde/enterprise-publishing-analytics-showcase/actions) · [Portfolio case study](https://tolulopelatunde.github.io/#enterprise)
 
-The public demonstration runs locally and in CI. Its proposed AWS architecture is documented, not deployed as a public cloud service.
+You can run the example locally or inspect the GitHub Actions runs. The repository also documents a proposed AWS design.
 
 ## Core capabilities
 
@@ -54,6 +54,6 @@ The public demonstration runs locally and in CI. Its proposed AWS architecture i
 
 ## Engineering principles
 
-Reproducibility, clear metric definitions, data quality, secure handling of information and transparent limitations underpin my work. Public projects use synthetic or demonstration data where appropriate; confidential professional implementations remain private.
+I document how I calculate metrics and how to rerun each analysis. Where the original data is private, I use synthetic examples to show the approach.
 
 [Explore my full portfolio](https://tolulopelatunde.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/tolulope-latunde/)
